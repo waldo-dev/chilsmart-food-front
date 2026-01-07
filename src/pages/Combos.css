@@ -1,0 +1,127 @@
+.combos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.combos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.combo-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.combo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.combo-header h3 {
+  margin: 0;
+  color: #1a1a2e;
+}
+
+.combo-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #667eea;
+}
+
+.combo-products {
+  flex: 1;
+}
+
+.combo-products strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.combo-products ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #666;
+}
+
+.combo-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.btn-add-product {
+  width: 100%;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border: 2px dashed #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.btn-add-product:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.combo-products-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.combo-product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+}
+
+.combo-product-item span {
+  flex: 1;
+  font-weight: 500;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantity-controls button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #e0e0e0;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantity-controls button:hover {
+  background: #f5f5f5;
+}
+
+.quantity-controls .remove-btn {
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+  margin-left: 0.5rem;
+}
+
